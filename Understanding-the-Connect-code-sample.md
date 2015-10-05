@@ -1,6 +1,4 @@
-# Call the unified API (preview) with a Node.js app
-
-In this article we look at the minimum tasks required to connect your application to Office 365 and call the unified API. We use code from the [Office 365 Node.js Connect sample using the unified API](https://github.com/OfficeDev/O365-Nodejs-Unified-API-Connect) to explain the main concepts that you have to implement in your app.
+In this article we look at the minimum tasks required to get an access token from Azure Active Directory (AD) and call the unified API. We will explain the main concepts that you have to implement in your app.
 
 ![Office 365 Node.js Connect sample screenshot](https://github.com/OfficeDev/O365-Nodejs-Unified-API-Connect/raw/master/readme-imgs/screenshot.PNG)
 
