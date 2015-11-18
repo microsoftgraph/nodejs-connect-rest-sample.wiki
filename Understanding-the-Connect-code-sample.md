@@ -1,10 +1,10 @@
-In this article we look at the minimum tasks required to get an access token from Azure Active Directory (AD) and call the unified API. We will explain the main concepts that you have to implement in your app.
+In this article we look at the minimum tasks required to get an access token from Azure Active Directory (AD) and call the Microsoft Graph API (previously called Office 365 unified API). We will explain the main concepts that you have to implement in your app.
 
 ![Office 365 Node.js Connect sample screenshot](https://github.com/OfficeDev/O365-Nodejs-Unified-API-Connect/raw/master/readme-imgs/screenshot.PNG)
 
 ## Overview
 
-To call the unified API, your web app must complete the following tasks.
+To call the Microsoft Graph API, your web app must complete the following tasks.
 
 1. [Register the application in Azure Active Directory](#register)
 2. [Install the Azure Active Directory Client Library for Node](#adal)
