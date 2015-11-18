@@ -154,7 +154,7 @@ router.get('/<application reply url>', function (req, res, next) {
 });
 ```
 
-The Microsoft Graph API is a very powerful, unifying API that can be used to interact with all kinds of Microsoft data. Check out the [API reference](https://msdn.microsoft.com/office/office365/howto/office-365-unified-api-reference) to explore what else you can accomplish with the unified API.
+The Microsoft Graph API is a very powerful, unifying API that can be used to interact with all kinds of Microsoft data. Check out the [API reference](https://msdn.microsoft.com/office/office365/howto/office-365-unified-api-reference) to explore what else you can accomplish with Microsoft Graph.
 
 ## Additional resources
 
