@@ -11,12 +11,12 @@ To call the Microsoft Graph API, your web app must complete the following tasks.
 3. [Redirect the browser to the sign-in page](#redirect)
 4. [Receive an authorization code in your reply URL page](#authcode)
 5. [Use `adal-node` to request an access token](#accesstoken)
-6. [Make a request to the unified API](#request)
+6. [Make a request to the Microsoft Graph API](#request)
 
 <a name="register"/>
 ## Register your application in Azure Active Directory
 
-Before you can start working with Office 365, you need to register your application on Azure Active Directory and set permissions to use the unified API services.
+Before you can start working with Office 365, you need to register your application on Azure Active Directory and set permissions to use the Microsoft Graph API services.
 
 See [Register your web server app with the Azure Management Portal](https://msdn.microsoft.com/office/office365/HowTo/add-common-consent-manually#bk_RegisterServerApp) for instructions, keep in mind the following details.
 
@@ -53,7 +53,7 @@ In the Connect sample, the authentication URL from [`authHelper.js#getAuthUrl`](
 ```javascript
 /**
  * Generate a fully formed uri to use for authentication based on the supplied resource argument
- * @return {string} a fully formed uri with which authentcation can be completed
+ * @return {string} a fully formed uri with which authentication can be completed
  */
 function getAuthUrl() {
     return credentials.authority + "/oauth2/authorize" +
@@ -87,7 +87,7 @@ See the [relevant code](https://github.com/OfficeDev/O365-Nodejs-Unified-API-Con
 <a name="accesstoken"/>
 ## Use `adal-node` to request an access token
 
-Now that we've authenticated with Azure Active Directory, our next step is to acquire an access token via adal-node. After we've done that, we'll be ready to make REST requests to the unified API.
+Now that we've authenticated with Azure Active Directory, our next step is to acquire an access token via adal-node. After we've done that, we'll be ready to make REST requests to Microsoft Graph.
 
 To request an access token, adal-node provides two callback functions.
 
@@ -127,9 +127,9 @@ function getTokenFromCode(res, code, callback) {
 ```
 
 <a name="request"/>
-## Make a request to the unified API
+## Make a request to Microsoft Graph
 
-To identify our requests to the unified API, our requests must be signed with an `Authorization` header containing the access token for any web service resource we request. A properly formed authorization header will include the access token from adal-node and will take the following form.
+To identify our requests to the Microsoft Graph API, our requests must be signed with an `Authorization` header containing the access token for any web service resource we request. A properly formed authorization header will include the access token from adal-node and will take the following form.
 
 `Authorization: Bearer <access token>`
 
@@ -154,9 +154,9 @@ router.get('/<application reply url>', function (req, res, next) {
 });
 ```
 
-The unified API is a very powerful, unifiying API that can be used to interact with all kinds of Microsoft data. Check out the [API reference](https://msdn.microsoft.com/office/office365/howto/office-365-unified-api-reference) to explore what else you can accomplish with the unified API.
+The Microsoft Graph API is a very powerful, unifying API that can be used to interact with all kinds of Microsoft data. Check out the [API reference](https://msdn.microsoft.com/office/office365/howto/office-365-unified-api-reference) to explore what else you can accomplish with the unified API.
 
 ## Additional resources
 
 - [Office Dev Center](http://dev.office.com)
-- [Microsoft unified API reference](https://msdn.microsoft.com/office/office365/howto/office-365-unified-api-reference)
+- [Microsoft Graph API Overview](http://graph.microsoft.io/docs)
